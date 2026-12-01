@@ -971,6 +971,13 @@ section {
   -webkit-text-fill-color: transparent;
 }
 
+.hero-aka {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.02em;
+}
+
 .hero-role {
   font-size: 1.35rem;
   color: var(--text-secondary);
