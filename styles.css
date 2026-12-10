@@ -1534,6 +1534,27 @@ section {
   font-style: italic;
 }
 
+.pub-links {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 0.35rem;
+  word-break: break-word;
+}
+
+.pub-links i {
+  margin-right: 0.25rem;
+}
+
+.pub-links a {
+  color: var(--accent-cyan);
+  text-decoration: none;
+}
+
+.pub-links a:hover,
+.pub-links a:focus-visible {
+  text-decoration: underline;
+}
+
 .pub-actions {
   display: flex;
   align-items: center;
